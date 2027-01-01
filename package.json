@@ -12,7 +12,7 @@
     "build:ask-index": "node scripts/build-ask-index.mjs"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.41.3",
+    "@astrojs/starlight": "^0.43.4",
     "@fontsource/ibm-plex-mono": "^5.2.7",
     "@fontsource/ibm-plex-sans": "^5.2.8",
     "astro": "^7.0.7"
